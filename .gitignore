@@ -1,0 +1,21 @@
+# Python / env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+
+# uv / pip
+uv.lock
+pip-wheel-metadata/
+
+# Streamlit / local artifacts
+runs/
+.streamlit/
+.cache/
+
+# OS / IDE
+*.swp
+.vscode/
+.idea/
